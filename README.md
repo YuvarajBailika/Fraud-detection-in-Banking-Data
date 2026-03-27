@@ -1,0 +1,1 @@
+Developed an ML application using SMOTE and a Voting Classifier with XGBoost and LightGBM to identify fraud patterns in transaction data with 99 percent accuracy. Built a secure Flask interface with OTP verification and real-time risk assessment capabilities.
